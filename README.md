@@ -34,7 +34,7 @@ Ajoutez les variables d'environnement dans `~/.bashrc` afin que Claude Code util
 cat << 'EOF' >> ~/.bashrc
 
 # Configuration OpenRouter pour Claude Code
-export ANTHROPIC_BASE_URL="https://openrouter.ai"
+export ANTHROPIC_BASE_URL="https://openrouter.ai/api"
 export ANTHROPIC_AUTH_TOKEN="VOTRE_CLE_API_OPENROUTER"
 export ANTHROPIC_API_KEY=""
 export ANTHROPIC_DEFAULT_SONNET_MODEL="deepseek/deepseek-chat"
