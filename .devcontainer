@@ -1,0 +1,12 @@
+{
+  "name": "Paperclip + Claude Code + OpenCode",
+  "image": "https://microsoft.com",
+  "postCreateCommand": "npm install -g paperclipai@latest @anthropic-ai/claude-code @opencode/cli",
+  "forwardPorts": [3100],
+  "portsAttributes": {
+    "3100": {
+      "label": "Interface Paperclip",
+      "onAutoForward": "notify"
+    }
+  }
+}
